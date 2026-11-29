@@ -20,7 +20,7 @@ $$
 
 Self-links get zero weight. Dividing each remaining weight by the publisher’s total gives its link probabilities. In the sampled networks each publisher draws 25 or 100 links with replacement. In the exact network it sends traffic in proportion to the probabilities themselves. In all three settings, a reader following PageRank jumps to a uniformly chosen outlet 15% of the time.
 
-The simulation holds reporting quality fixed. It measures how partisan linking affects the ranking. The essay also considers how the prospect of earning those links influences editorial decisions. The simulation parameter $\theta$ weights camp membership before normalization. The essay’s $s$ is the partisan share of incoming link traffic for a particular pair of outlets.
+The simulation holds reporting quality fixed. It measures how partisan linking affects the ranking. The essay also considers how the prospect of earning those links influences editorial decisions. In the essay’s notation, the simulation sets $Q_j=\exp(q_j)$ and $A_{ij}=1$ for outlets in the same camp and zero otherwise. The parameter $\theta$ sets the weight on this preference.
 
 ## Reproduce
 
