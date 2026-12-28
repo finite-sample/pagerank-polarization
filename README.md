@@ -26,7 +26,7 @@ The simulation holds reporting quality fixed. The table reports the Pearson corr
 
 The same-camp bonus changes two things. Publishers send less traffic to the other camp. Within their own camp, they give every outlet the same bonus, so a good outlet has less of an advantage over a poor one.
 
-To separate the two, keep each publisher’s probability of linking across camps exactly as it was at $\theta=0.98$. Within either camp, let the chance of choosing an outlet be proportional to $\exp(q_j)$. With 25 links, the median correlation is now **0.799**, compared with **0.297** under the original rule. It is higher in all 100 paired simulations. In this model, the decline depends on how publishers choose among outlets in their own camp. Fewer links across camps alone do little to the correlation.
+To separate the two, keep each publisher’s probability of linking across camps exactly as it was at $\theta=0.98$. Within either camp, let the chance of choosing an outlet be proportional to $\exp(q_j)$. With 25 links, the median correlation is now **0.799**, compared with **0.297** under the original rule. It is higher in all 100 paired simulations. Here the camps have the same size and draw quality from the same distribution. With those assumptions, fewer links across camps alone do little to the correlation. The decline depends on how publishers choose among outlets in their own camp.
 
 ## Reproduce
 
